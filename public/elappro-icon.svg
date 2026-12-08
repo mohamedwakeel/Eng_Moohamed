@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="elapproRail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="55%" stop-color="#14B8A6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="elapproPulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#0B1220" />
+  <path d="M24 0V128 M48 0V128 M72 0V128 M96 0V128 M0 24H128 M0 48H128 M0 72H128 M0 96H128" stroke="#182438" stroke-width="1" />
+  <rect x="10" y="10" width="108" height="108" rx="22" fill="none" stroke="#1F304A" stroke-width="1.2" />
+  <!-- Left Vertical Power Rail -->
+  <rect x="28" y="26" width="14" height="76" rx="2" fill="url(#elapproRail)" />
+  <!-- Top Emerald Busbar + Terminal Node -->
+  <line x1="45" y1="34" x2="86" y2="34" stroke="#10B981" stroke-width="6.5" stroke-linecap="round" />
+  <circle cx="93" cy="34" r="6.5" fill="#0B1220" stroke="#10B981" stroke-width="4.5" />
+  <!-- Middle Electric Pulse Busbar -->
+  <path d="M42 64 H58 L64 51 L68 77 L74 64 H88" fill="none" stroke="url(#elapproPulse)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Bottom Silver-White Busbar + Terminal Node -->
+  <line x1="45" y1="94" x2="86" y2="94" stroke="#E2E8F0" stroke-width="6.5" stroke-linecap="round" />
+  <circle cx="93" cy="94" r="6.5" fill="#0B1220" stroke="#E2E8F0" stroke-width="4.5" />
+</svg>

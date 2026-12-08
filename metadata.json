@@ -1,0 +1,6 @@
+{
+  "name": "محاكي الكلاسيك كنترول 3D",
+  "description": "محاكي احترافي ثلاثي الأبعاد لتصميم وتوصيل واختبار دوائر القوى والتحكم الكهربائي الصناعي (Classic Control 3D).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

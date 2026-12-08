@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ELAPPRO</string>
+    <string name="app_subtitle">Electrical Design &amp; Simulation</string>
+    <string name="app_developer_brand">Powered by Eng Mohammad</string>
+    <string name="splash_subtitle">Electrical Design &amp; Simulation</string>
+    <string name="press_back_again_to_exit">اضغط رجوع مرة أخرى للخروج من ELAPPRO</string>
+    <string name="file_saved_downloads">تم الحفظ في التنزيلات/ELAPPRO: %1$s</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_open">فتح</string>
+    <string name="backup_sheet_title">ELAPPRO — التخزين المحلي والنسخ الاحتياطي</string>
+    <string name="backup_export_all">تصدير نسخة احتياطية لجميع المشاريع (JSON)</string>
+    <string name="backup_import_all">استعادة نسخة احتياطية (JSON)</string>
+    <string name="backup_safe_hint">جميع مشاريع ELAPPRO محفوظة بشكل دائم وآمن داخل قاعدة بيانات Android Room SQLite وتعمل بدون إنترنت ولا تُفقد عند تحديث التطبيق.</string>
+    <string name="close">إغلاق</string>
+</resources>
